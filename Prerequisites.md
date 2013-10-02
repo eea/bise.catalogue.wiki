@@ -88,7 +88,7 @@ rbenv global 1.9.3-p448
 gem install bundler --no-ri --no-rdoc
 rbenv rehash
 ```
-# Setup GitHub
+# Setup GitHub credentials
 ```
 ssh git@github.com
 The authenticity of host 'github.com (207.97.227.239)' can't be established.
