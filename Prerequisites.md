@@ -81,6 +81,7 @@ rbenv bootstrap-ubuntu-12-04
 # Ruby 1.9.3-p448
 ```
 rbenv install 1.9.3-p448
+rbenv global 1.9.3-p448
 ```
 # Bundler
 ```
