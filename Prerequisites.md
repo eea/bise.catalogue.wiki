@@ -31,7 +31,7 @@ Create a user with its password:
 postgres=# create user catalogue with password '****';
 CREATE ROLE
 ```
-# NODEJS for Asset pipeline
+# NodeJS for Asset pipeline
 ```
 # add-apt-repository ppa:chris-lea/node.js
 # apt-get update
