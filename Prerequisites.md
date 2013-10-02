@@ -3,48 +3,40 @@ BISE Catalogue is intended to run on Linux/Unix-based operating systems. It has 
 Be sure that you have this software and libraries installed on the server before launching a deployment tasks. These must be globally installed by the server administrator.
 
 # Initial steps
-
 ```
-# apt-get -y install curl git-core python-software-properties
+sudo apt-get -y install curl git-core python-software-properties
 ```
-
 # Nginx
 ```
-# add-apt-repository ppa:nginx/stable
-# apt-get update
-# apt-get -y install nginx
-# service nginx start
+sudo add-apt-repository ppa:nginx/stable
+sudo apt-get update
+sudo apt-get -y install nginx
+sudo service nginx start
 ```
-
 # PostgreSQL
-
 ```
-# add-apt-repository ppa:pitti/postgresql
-# apt-get update
-# apt-get install postgresql libpq-dev
-# sudo -u postgres psql
+sudo add-apt-repository ppa:pitti/postgresql
+sudo apt-get update
+sudo apt-get install postgresql libpq-dev
+sudo sudo -u postgres psql
 ```
-
+Set a password for the postgres user:
 ```
 postgres=# \password
 Enter new password: 
 Enter it again:
 ```
-
 Create a user with its password:
 ```
 postgres=# create user catalogue with password '****';
 CREATE ROLE
 ```
-
 # NODEJS for Asset pipeline
-
 ```
 # add-apt-repository ppa:chris-lea/node.js
 # apt-get update
 # apt-get -y install nodejs
 ```
-
 # Add a deployer user
 ```
 # adduser deployer --ingroup admin
@@ -64,20 +56,54 @@ Enter the new value, or press ENTER for the default
         Other []: 
 Is the information correct? [Y/n] Y
 ```
-
 # RVM or RBENV
-
-...
-
-# Ruby 1.9.3
-
-...
-
-
-
-
+After creating a user, login to the maching with deployer user and install rbenv or rvm.
+```
+curl -L https://raw.github.com/fesplugas/rbenv-installer/master/bin/rbenv-installer | bash
+```
+When this command finishes it will tell us to add some lines to load rbenv in .bashrc:
+```
+if [ -d \$HOME/.rbenv ]; then
+  export PATH="$HOME/.rbenv/bin:$PATH"
+  eval "$(rbenv init -)"
+fi
+# You must paste the lines above this line
+[ -z "$PS1" ] && return
+```
+Load bashrc profile:
+```
+source ~/.bashrc
+```
+And bootstrap rbenv with commands available (i.e: for ubuntu 12.04)
+```
+rbenv bootstrap-ubuntu-12-04
+```
+# Ruby 1.9.3-p448
+```
+rbenv install 1.9.3-p448
+```
+# Bundler
+```
+gem install bundler --no-ri --no-rdoc
+rbenv rehash
+```
+# Setup GitHub
+```
+ssh git@github.com
+The authenticity of host 'github.com (207.97.227.239)' can't be established.
+RSA key fingerprint is 16:27:ac:a5:76:28:2d:36:63:1b:56:4d:eb:df:a6:48.
+Are you sure you want to continue connecting (yes/no)? yes
+Warning: Permanently added 'github.com,207.97.227.239' (RSA) to the list of known hosts.
+Permission denied (publickey).
+```
 
 # ElasticSearch
-
-
-...
+The search engine should be setup in a separated server. Change XX and Y with its version.
+```
+wget https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-0.XX.Y.deb
+sudo dpkg -i elasticsearch-0.XX.Y.deb
+```
+And setup the elasticsearch node editing the file in:
+```
+/etc/elasticsearch/elasticsearch.yml
+```
