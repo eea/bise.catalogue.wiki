@@ -33,9 +33,9 @@ CREATE ROLE
 ```
 # NodeJS for Asset pipeline
 ```
-# add-apt-repository ppa:chris-lea/node.js
-# apt-get update
-# apt-get -y install nodejs
+sudo add-apt-repository ppa:chris-lea/node.js
+sudo apt-get update
+sudo apt-get -y install nodejs
 ```
 # Add a deployer user
 ```
