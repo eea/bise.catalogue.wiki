@@ -74,6 +74,11 @@ gem install bundler --no-ri --no-rdoc
 ```
 
 # ElasticSearch
+Install Java runtime environment
+```
+sudo apt-get install openjdk-7-jre-headless -y
+```
+
 The search engine should be setup in a separated server. Change XX and Y with its version.
 ```
 wget https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-0.XX.Y.deb
@@ -95,4 +100,3 @@ path.conf = /etc/elasticsearch
 transport.tcp.compress: true
 http.max_content_length: 100
 ```
-
