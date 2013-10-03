@@ -83,6 +83,11 @@ Install Ruby 1.9.3-p448
 rbenv install 1.9.3-p448
 rbenv global 1.9.3-p448
 ```
+To ensure Ruby is installed correctly, run this command:
+```
+ruby -v
+ruby 1.9.3p448 (2013-06-27 revision 41675) [x86_64-linux]
+```
 
 # Bundler
 ```
