@@ -1,4 +1,4 @@
-Once followed all the steps described in prerequisites, project can be deploy with a automated task.
+Once followed all the steps described in prerequisites, project can be deploy with an automated task.
 
 ### Clone the project
 ```
