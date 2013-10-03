@@ -20,6 +20,10 @@ role :db,  "89.0.1.129"
 cap deploy:setup
 cap deploy:cold
 ```
+** on deploy:setup will break due to you must copy this file and edit it:
+```
+cp /home/deployer/apps/catalogue/shared/config/database.example.yml /home/deployer/apps/catalogue/shared/config/database.yml
+```
 
 ### Next deployments
 This automated task will deploy the latest commit from the branch specified in "config/deploy.rb" file.
