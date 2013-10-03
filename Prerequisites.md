@@ -79,7 +79,7 @@ The search engine should be setup in a separated server. Change XX and Y with it
 wget https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-0.XX.Y.deb
 sudo dpkg -i elasticsearch-0.XX.Y.deb
 ```
-And setup the elasticsearch node editing the file in:
+And setup the elasticsearch following the steps provided in [ElasticSearch Documentation](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-configuration.html) editing the file in:
 ```
 /etc/elasticsearch/elasticsearch.yml
 ```
