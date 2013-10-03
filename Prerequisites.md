@@ -18,11 +18,11 @@ sudo service nginx start
 sudo add-apt-repository ppa:pitti/postgresql
 sudo apt-get update
 sudo apt-get install postgresql libpq-dev
-sudo sudo -u postgres psql
 ```
 Set a password for the postgres user:
 ```
 postgres=# \password
+sudo sudo -u postgres psql
 Enter new password: 
 Enter it again:
 ```
