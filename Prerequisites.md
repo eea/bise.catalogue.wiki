@@ -26,16 +26,6 @@ postgres=# \password
 Enter new password: 
 Enter it again:
 ```
-Create a user with its password:
-```
-postgres=# create user catalogue with password '****';
-CREATE ROLE
-```
-To create database follow the steps to download the project from github, and launch the following task from project's main path:
-```
-rake db:migrate:reset RAILS_ENV=production
-```
-
 # NodeJS for Asset pipeline
 ```
 sudo add-apt-repository ppa:chris-lea/node.js
