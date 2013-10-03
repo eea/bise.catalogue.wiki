@@ -60,30 +60,13 @@ sudo adduser deployer sudo
 # RVM or RBENV
 After creating a user, login to the maching with deployer user and install rbenv or rvm.
 ```
-curl -L https://raw.github.com/fesplugas/rbenv-installer/master/bin/rbenv-installer | bash
+\curl -L https://get.rvm.io | bash -s stable
 ```
-When this command finishes it will tell us to add some lines to load rbenv in .bashrc:
+# Ruby
+Install Ruby 1.9.3-p448
 ```
-export RBENV_ROOT="${HOME}/.rbenv"
-if [ -d "${RBENV_ROOT}" ]; then
-  export PATH="${RBENV_ROOT}/bin:${PATH}"
-  eval "$(rbenv init)"
-fi
-# You must paste rbenv lines above this line
-[ -z "$PS1" ] && return
-```
-Load bashrc profile:
-```
-source ~/.bashrc
-```
-And bootstrap rbenv with commands available (i.e: for ubuntu 12.04)
-```
-rbenv bootstrap-ubuntu-12-04
-```
-# Ruby 1.9.3-p448
-```
-rbenv install 1.9.3-p448
-rbenv global 1.9.3-p448
+rvm install 1.9.3-p448
+rvm user 1.9.3-p448
 ```
 # Bundler
 ```
