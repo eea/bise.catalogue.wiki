@@ -83,3 +83,16 @@ And setup the elasticsearch following the steps provided in [ElasticSearch Docum
 ```
 /etc/elasticsearch/elasticsearch.yml
 ```
+
+Example config file for a single elasticsearch cluster:
+```
+cluster.name: "Catalogue Cluster"
+node.name: "Catalogue Master Node"
+node.master: true
+index.number_of_shards: 5
+index.number_of_replicas: 1
+path.conf = /etc/elasticsearch
+transport.tcp.compress: true
+http.max_content_length: 250
+```
+
