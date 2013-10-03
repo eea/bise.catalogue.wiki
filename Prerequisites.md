@@ -100,6 +100,14 @@ path.conf = /etc/elasticsearch
 transport.tcp.compress: true
 http.max_content_length: 100
 ```
+Start the server:
+```
+sudo service elasticsearch start
+```
+To ensure elasticsearch is working fine, you can launch this command and it should return a JSON if a elastic search is up and running:
+```
+curl http://localhost:9200
+```
 
 # Next steps
 After installing all the prerequisites, follow the steps to deploy on this server:
