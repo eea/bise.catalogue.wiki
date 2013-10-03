@@ -93,6 +93,6 @@ index.number_of_shards: 5
 index.number_of_replicas: 1
 path.conf = /etc/elasticsearch
 transport.tcp.compress: true
-http.max_content_length: 250
+http.max_content_length: 100
 ```
 
