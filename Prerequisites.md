@@ -72,15 +72,6 @@ rvm user 1.9.3-p448
 ```
 gem install bundler --no-ri --no-rdoc
 ```
-# Setup GitHub credentials
-```
-ssh git@github.com
-The authenticity of host 'github.com (207.97.227.239)' can't be established.
-RSA key fingerprint is 16:27:ac:a5:76:28:2d:36:63:1b:56:4d:eb:df:a6:48.
-Are you sure you want to continue connecting (yes/no)? yes
-Warning: Permanently added 'github.com,207.97.227.239' (RSA) to the list of known hosts.
-Permission denied (publickey).
-```
 
 # ElasticSearch
 The search engine should be setup in a separated server. Change XX and Y with its version.
