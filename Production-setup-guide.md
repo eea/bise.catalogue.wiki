@@ -19,10 +19,15 @@ production:
 ```
 
 ### Deployment options
-Edit file in config/deploy.rb" and change the following lines with values set up in the server.
+Edit file in config/deploy.rb" and change the following lines with values of the server.
 ```
 set :user, "deployer"
 set :password, "********"
+
+role :web, "89.0.1.129"                          # Your HTTP server, Apache/etc
+role :app, "89.0.1.129"                          # This may be the same as your `Web` server
+role :db,  "89.0.1.129", :primary => true        # This is where Rails migrations will run
+role :db,  "89.0.1.129"
 ```
 ### First deployment
 ```
@@ -35,4 +40,3 @@ This automated task will deploy the latest commit from the branch specified in "
 ```
 cap deploy
 ```
-
