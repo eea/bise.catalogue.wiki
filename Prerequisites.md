@@ -21,7 +21,7 @@ sudo apt-get install postgresql libpq-dev
 ```
 Set a password for the postgres user:
 ```
-sudo sudo -u postgres psql
+sudo -u postgres psql
 postgres=# \password
 Enter new password: 
 Enter it again:
