@@ -100,3 +100,7 @@ path.conf = /etc/elasticsearch
 transport.tcp.compress: true
 http.max_content_length: 100
 ```
+
+# Next steps
+After installing all the prerequisites, follow the steps to deploy on this server:
+[Production Setup Guide](https://github.com/eea/bise.catalogue/wiki/Production-setup-guide)
