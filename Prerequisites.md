@@ -58,11 +58,12 @@ curl -L https://raw.github.com/fesplugas/rbenv-installer/master/bin/rbenv-instal
 ```
 When this command finishes it will tell us to add some lines to load rbenv in .bashrc:
 ```
-if [ -d \$HOME/.rbenv ]; then
-  export PATH="$HOME/.rbenv/bin:$PATH"
-  eval "$(rbenv init -)"
+export RBENV_ROOT="${HOME}/.rbenv"
+if [ -d "${RBENV_ROOT}" ]; then
+  export PATH="${RBENV_ROOT}/bin:${PATH}"
+  eval "$(rbenv init)"
 fi
-# You must paste the lines above this line
+# You must paste rbenv lines above this line
 [ -z "$PS1" ] && return
 ```
 Load bashrc profile:
