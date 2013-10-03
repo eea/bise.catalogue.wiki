@@ -71,7 +71,6 @@ rvm user 1.9.3-p448
 # Bundler
 ```
 gem install bundler --no-ri --no-rdoc
-rbenv rehash
 ```
 # Setup GitHub credentials
 ```
