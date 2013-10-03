@@ -53,7 +53,7 @@ Is the information correct? [Y/n] Y
 ```
 Add user to sudoers if needed:
 ```
-sudo adduser <username> sudo
+sudo adduser deployer sudo
 ```
 
 
