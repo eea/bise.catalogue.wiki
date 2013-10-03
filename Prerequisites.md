@@ -51,6 +51,12 @@ Enter the new value, or press ENTER for the default
         Other []: 
 Is the information correct? [Y/n] Y
 ```
+Add user to sudoers if needed:
+```
+sudo adduser <username> sudo
+```
+
+
 # RVM or RBENV
 After creating a user, login to the maching with deployer user and install rbenv or rvm.
 ```
