@@ -18,6 +18,20 @@ role :db,  "89.0.1.129"
 ### First deployment
 ```
 cap deploy:setup
+```
+Set database connection creating a file in: /home/deployer/apps/catalogue/shared/config/database.yml
+```
+production:
+  adapter: postgresql
+  encoding: unicode
+  database: catalogue_production
+  pool: 5
+  host: localhost
+  username: postgres
+  password: ********
+```
+After setting up database connection, deploy from project path:
+```
 cap deploy:cold
 ```
 ** on deploy:setup will break due to you must copy this file and edit it:
@@ -29,17 +43,4 @@ cp /home/deployer/apps/catalogue/shared/config/database.example.yml /home/deploy
 This automated task will deploy the latest commit from the branch specified in "config/deploy.rb" file.
 ```
 cap deploy
-```
-
-### Database connection
-Copy file in "config/database.example.yml" to "config/database.yml" and edit production parameters:
-```
-production:
-  adapter: postgresql
-  encoding: unicode
-  database: catalogue_production
-  pool: 5
-  host: 192.168.1.10
-  username: postgres
-  password: ********
 ```
