@@ -27,6 +27,13 @@ Set search engine connection duplicating the example file
 cp /home/deployer/apps/catalogue/shared/config/elasticsearch.example.yml /home/deployer/apps/catalogue/shared/config/elasticsearch.yml
 ```
 
+### Environment Variables
+In order to check LDAP roles is necessary to duplicate default.env file and add Eionet LDAP admin user and pass on it.
+```
+EIONET_USER: default_user
+EIONET_PASS: default_pass
+```
+
 ### Deployment options
 Edit file in config/deploy.rb" and change the following lines with server's values:
 ```
