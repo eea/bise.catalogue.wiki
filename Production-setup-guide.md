@@ -21,6 +21,11 @@ production:
   password: ********
 ```
 
+### ElasticSearch setup
+Set search engine connection duplicating the example file
+```
+cp /home/deployer/apps/catalogue/shared/config/elasticsearch.example.yml /home/deployer/apps/catalogue/shared/config/elasticsearch.yml
+```
 
 ### Deployment options
 Edit file in config/deploy.rb" and change the following lines with server's values:
