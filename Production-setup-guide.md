@@ -6,7 +6,7 @@ git clone git@github.com:eea/bise.catalogue.git
 cd bise.catalogue
 ```
 ### Database setup
-Set database connection creating a file in: /home/deployer/apps/catalogue/shared/config/database.yml
+Set database connection creating a file in: bise.catalogue/config/database.yml
 ```
 cp config/database.example.yml config/database.yml
 ```
