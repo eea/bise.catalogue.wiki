@@ -50,3 +50,15 @@ This automated task will deploy the latest commit from the branch specified in "
 ```
 cap deploy
 ```
+
+### Delete Nginx default enabled site:
+In the server:
+```
+rm -rfv /etc/nginx/sites-enabled/default
+```
+
+Restart Nginx and Unicorn
+```
+sudo service unicorn_catalogue restart
+sudo service nginx restart
+```
