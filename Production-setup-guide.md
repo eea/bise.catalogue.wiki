@@ -8,7 +8,7 @@ cd bise.catalogue
 ### Database setup
 Set database connection creating a file in: /home/deployer/apps/catalogue/shared/config/database.yml
 ```
-cp /home/deployer/apps/catalogue/shared/config/database.example.yml /home/deployer/apps/catalogue/shared/config/database.yml
+cp config/database.example.yml config/database.yml
 ```
 Edit production details:
 ```
