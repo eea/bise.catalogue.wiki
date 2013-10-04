@@ -69,17 +69,14 @@ After creating a user, login to machine with deployer user and install rbenv.
 ```
 curl -L https://raw.github.com/fesplugas/rbenv-installer/master/bin/rbenv-installer | bash
 ```
-Edit .profile file and add the following lines:
+Edit .bash_profile file and add the following lines:
 ```
-export RBENV_ROOT="${HOME}/.rbenv"
-if [ -d "${RBENV_ROOT}" ]; then
-  export PATH="${RBENV_ROOT}/bin:$PATH"
-  eval "$(rbenv init)"
-fi
+export PATH="/home/deployer/.rbenv/bin:$PATH"
+eval "$(rbenv init -)"
 ```
-Load .profile file
+Load .bash_profile file
 ```
-source .profile
+source .bash_profile
 ```
 And bootstrap rbenv with this way:
 ```
