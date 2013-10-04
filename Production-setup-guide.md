@@ -23,9 +23,9 @@ production:
 ```
 
 ### ElasticSearch setup
-Set search engine connection duplicating the example file
+Set search engine connection editing file at path:
 ```
-cp /home/deployer/apps/catalogue/shared/config/elasticsearch.example.yml /home/deployer/apps/catalogue/shared/config/elasticsearch.yml
+config/elasticsearch.yml
 ```
 
 ### Environment Variables
