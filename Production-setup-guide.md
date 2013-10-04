@@ -1,5 +1,6 @@
 Once followed all the steps described in prerequisites, project can be deploy with an automated task.
 ### Clone the project
+Download the sourcecode from GitHub in your local machine:
 ```
 git clone git@github.com:eea/bise.catalogue.git
 cd bise.catalogue
