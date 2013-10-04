@@ -4,6 +4,24 @@ Once followed all the steps described in prerequisites, project can be deploy wi
 git clone git@github.com:eea/bise.catalogue.git
 cd bise.catalogue
 ```
+### Database setup
+Set database connection creating a file in: /home/deployer/apps/catalogue/shared/config/database.yml
+```
+cp /home/deployer/apps/catalogue/shared/config/database.example.yml /home/deployer/apps/catalogue/shared/config/database.yml
+```
+Edit production details:
+```
+production:
+  adapter: postgresql
+  encoding: unicode
+  database: catalogue_production
+  pool: 5
+  host: localhost
+  username: postgres
+  password: ********
+```
+
+
 ### Deployment options
 Edit file in config/deploy.rb" and change the following lines with server's values:
 ```
@@ -16,28 +34,16 @@ role :db,  "89.0.1.129", :primary => true        # This is where Rails migration
 role :db,  "89.0.1.129"
 ```
 ### First deployment
+Set up deployment configurations and create release folders
 ```
 cap deploy:setup
 ```
-Set database connection creating a file in: /home/deployer/apps/catalogue/shared/config/database.yml
-```
-production:
-  adapter: postgresql
-  encoding: unicode
-  database: catalogue_production
-  pool: 5
-  host: localhost
-  username: postgres
-  password: ********
-```
-After setting up database connection, deploy from project path:
+** on deploy:setup can break if you don't create database.yml.
 ```
 cap deploy:cold
 ```
-** on deploy:setup will break due to you must copy this file and edit it:
-```
-cp /home/deployer/apps/catalogue/shared/config/database.example.yml /home/deployer/apps/catalogue/shared/config/database.yml
-```
+
+
 
 ### Next deployments
 This automated task will deploy the latest commit from the branch specified in "config/deploy.rb" file.
