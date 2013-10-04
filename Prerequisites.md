@@ -26,6 +26,13 @@ postgres=# \password
 Enter new password: 
 Enter it again:
 ```
+
+Exit from the postgres user environment
+
+```
+exit
+```
+
 # NodeJS for Asset pipeline
 ```
 sudo add-apt-repository ppa:chris-lea/node.js
