@@ -1,10 +1,65 @@
 Once followed all the steps described in prerequisites, project can be deploy with an automated task.
+
+First of all, we need to install also in the local machine the same version or ruby installed in the deployment server. We will follow the following steps:
+
+After creating a user, login to machine with deployer user and install rbenv.
+```
+curl -L https://raw.github.com/fesplugas/rbenv-installer/master/bin/rbenv-installer | bash
+```
+Edit .bash_profile file and add the following lines:
+```
+export PATH="/home/deployer/.rbenv/bin:$PATH"
+eval "$(rbenv init -)"
+```
+Load .bash_profile file
+```
+source .bash_profile
+```
+And bootstrap rbenv with this way:
+```
+rbenv bootstrap-ubuntu-12-04
+```
+Install Ruby 1.9.3-p448
+```
+rbenv install 1.9.3-p448
+rbenv global 1.9.3-p448
+```
+To ensure Ruby is installed correctly, run this command:
+```
+ruby -v
+ruby 1.9.3p448 (2013-06-27 revision 41675) [x86_64-linux]
+```
+
+Install `gem`:
+
+```
+cd /tmp
+wget http://production.cf.rubygems.org/rubygems/rubygems-2.1.5.tgz
+tar xzf rubygems-2.1.5.tgz
+cd rubygems-2.1.5
+ruby setup.rb
+```
+
+Install `bundler`:
+
+```
+gem install bundler
+```
+
 ### Clone the project
 Download the sourcecode from GitHub in your local machine:
 ```
 git clone git@github.com:eea/bise.catalogue.git
 cd bise.catalogue
 ```
+
+Install the dependencies:
+
+```
+rbenv exec bundle install
+```
+
+
 ### Database setup
 Set database connection creating a file in: bise.catalogue/config/database.yml
 ```
