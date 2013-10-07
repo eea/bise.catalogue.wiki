@@ -4,7 +4,7 @@ Be sure that you have this software and libraries installed on the server before
 
 # Initial steps
 ```
-sudo apt-get -y install curl git-core python-software-properties
+sudo apt-get -y install curl git-core python-software-properties libsqlite3-dev
 ```
 # Nginx
 ```
