@@ -2,7 +2,7 @@ Once followed all the steps described in prerequisites, project can be deploy wi
 
 First of all, we need to install also in the local machine the same version or ruby installed in the deployment server. We will follow the following steps:
 
-After creating a user, login to machine with deployer user and install rbenv.
+Install `rbenv`:
 ```
 curl -L https://raw.github.com/fesplugas/rbenv-installer/master/bin/rbenv-installer | bash
 ```
