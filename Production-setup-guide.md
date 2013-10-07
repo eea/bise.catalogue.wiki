@@ -84,7 +84,7 @@ config/elasticsearch.yml
 ```
 
 ### Environment Variables
-In order to check LDAP roles is necessary to duplicate default.env file and add Eionet LDAP admin user and pass on it.
+In order to check LDAP roles is necessary to duplicate default.env as Dotenv.env file and add Eionet LDAP admin user and pass on it.
 ```
 EIONET_USER: default_user
 EIONET_PASS: default_pass
