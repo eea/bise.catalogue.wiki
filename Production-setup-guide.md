@@ -83,11 +83,28 @@ Set search engine connection editing file at path:
 config/elasticsearch.yml
 ```
 
-### Environment Variables
-In order to check LDAP roles is necessary to duplicate default.env as Dotenv.env file and add Eionet LDAP admin user and pass on it.
+### LDAP setup
+To setup ldap connection is necessary to duplicate default.env as Dotenv.env file and add Eionet LDAP admin user and pass on it.
 ```
 EIONET_USER: default_user
 EIONET_PASS: default_pass
+```
+
+Also, ldap.yml file must be created from ldap.default.yml:
+```
+cp config/ldap.default.yml config/ldap.yml
+```
+An edit the admin user details in production environment:
+```
+production:
+  host: ldap.eionet.europa.eu
+  port: 389
+  attribute: uid
+  base: ou=Users,o=EIONET,l=Europe
+  admin_user: uid=arriejon,ou=Users,o=EIONET,l=Europe
+  admin_password: <<PASSWORD>>
+  ssl: false
+  <<: *AUTHORIZATIONS
 ```
 
 ### Deployment options
