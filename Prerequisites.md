@@ -11,6 +11,7 @@ Be sure that you have this software and libraries installed on the server before
 ```
 # wget http://nginx.org/packages/centos/6/noarch/RPMS/nginx-release-centos-6-0.el6.ngx.noarch.rpm
 # rpm -ivh nginx-release-centos-6-0.el6.ngx.noarch.rpm
+# yum install nginx
 # /etc/init.d/nginx start
 ```
 
