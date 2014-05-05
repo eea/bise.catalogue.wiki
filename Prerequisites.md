@@ -22,20 +22,19 @@ Be sure that you have this software and libraries installed on the server before
 
 # PostgreSQL
 ```
-sudo add-apt-repository ppa:pitti/postgresql
-sudo apt-get update
-sudo apt-get install postgresql libpq-dev
+# yum install postgresql postgresql-server postgresql-devel
+# service postgresql initdb
 ```
+
 Set a password for the postgres user:
 ```
-sudo -u postgres psql
+# su - postgres
+$ psql
 postgres=# \password
-Enter new password: 
-Enter it again:
 ```
+And set password twice.
 
 Exit from the postgres user environment
-
 ```
 exit
 ```
