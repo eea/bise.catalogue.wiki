@@ -15,6 +15,11 @@ Be sure that you have this software and libraries installed on the server before
 # /etc/init.d/nginx start
 ```
 
+### Turn on nginx service
+```
+# chkconfig nginx on
+```
+
 # PostgreSQL
 ```
 sudo add-apt-repository ppa:pitti/postgresql
