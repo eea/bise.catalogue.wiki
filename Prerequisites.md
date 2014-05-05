@@ -31,6 +31,7 @@ Set a password for the postgres user:
 # su - postgres
 $ psql
 postgres=# \password
+postgres=# \q
 ```
 And set password twice.
 
