@@ -1,10 +1,10 @@
-BISE Catalogue is intended to run on Linux/Unix-based operating systems. It has been used and tested on Ubuntu Server 12.04 and Mac OSX 10.8.
+BISE Catalogue is intended to run on Linux/Unix-based operating systems. It has been used and tested on CentOS 6.5.4 and Mac OSX.
 
 Be sure that you have this software and libraries installed on the server before launching a deployment tasks. These must be globally installed by the server administrator.
 
 # Initial steps
 ```
-sudo apt-get -y install curl git-core python-software-properties libsqlite3-dev
+# yum install curl git-core python-software-properties libsqlite3-dev
 ```
 # Nginx
 ```
