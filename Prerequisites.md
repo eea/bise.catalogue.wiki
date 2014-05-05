@@ -42,10 +42,16 @@ exit
 
 # NodeJS for Asset pipeline
 ```
-sudo add-apt-repository ppa:chris-lea/node.js
-sudo apt-get update
-sudo apt-get -y install nodejs
+yum -y groupinstall "Development Tools"
+cd /usr/src
+wget http://nodejs.org/dist/v0.10.28/node-v0.10.28.tar.gz
+tar zxf node-v0.10.28.tar.gz
+cd node-v0.10.28
+./configure
+make
+make install
 ```
+
 # Add a deployer user
 ```
 # adduser deployer --ingroup adm
