@@ -97,13 +97,14 @@ gem install bundler --no-ri --no-rdoc
 # ElasticSearch
 Install Java runtime environment
 ```
-sudo apt-get install openjdk-7-jre-headless -y
+sudo yum install java-1.7.0-openjdk-headless.x86_64
 ```
 
 The search engine should be setup in a separated server. Change XX and Y with its version.
 ```
-wget https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-0.XX.Y.deb
-sudo dpkg -i elasticsearch-0.XX.Y.deb
+sudo rpm -Uvh https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-1.3.2.noarch.rpm
+sudo /bin/systemctl daemon-reload
+sudo /bin/systemctl enable elasticsearch.service
 ```
 Add the following lines to the /etc/elasticsearch/elasticsearch.yml file:
 ```
