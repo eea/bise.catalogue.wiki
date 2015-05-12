@@ -1,2 +1,2 @@
-* [Prerequisites](https://github.com/eea/bise.catalogue/wiki/Prerequisites CentOS)
+* [Prerequisites](https://github.com/eea/bise.catalogue/wiki/Prerequisites)
 * [Production setup](https://github.com/eea/bise.catalogue/wiki/Production-setup-guide)
