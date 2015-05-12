@@ -52,6 +52,7 @@ Do some setup for capybara:
 ```
 sudo yum install epel-release
 sudo yum install qtwebkit-devel
+sudo ln -s /usr/lib64/qt4/bin/qmake /usr/bin/qmake
 ```
 
 ### Clone the project
