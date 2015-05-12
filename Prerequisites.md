@@ -55,26 +55,12 @@ make install
 
 # Add a deployer user
 ```
-# adduser deployer -g adm
-Adding user `deployer' ...
-Adding new user `deployer' (1000) with group `adm' ...
-Creating home directory `/home/deployer' ...
-Copying files from `/etc/skel' ...
-Enter new UNIX password: 
-Retype new UNIX password: 
-passwd: password updated successfully
-Changing the user information for deployer
-Enter the new value, or press ENTER for the default
-        Full Name []: 
-        Room Number []: 
-        Work Phone []: 
-        Home Phone []: 
-        Other []: 
-Is the information correct? [Y/n] Y
+# adduser deployer 
+# passwd deployer
 ```
 Add user to sudoers if needed:
 ```
-sudo adduser deployer sudo
+usermode deployer -G wheel
 ```
 
 
