@@ -24,6 +24,7 @@ Be sure that you have this software and libraries installed on the server before
 ```
 # yum install postgresql postgresql-server postgresql-devel
 # service postgresql initdb
+# service postgresql start
 ```
 
 Set a password for the postgres user:
