@@ -40,10 +40,18 @@ cd rubygems-2.1.5
 ruby setup.rb
 ```
 
+#### Actual pre-setup:
+
 Install `bundler`:
 
 ```
 gem install bundler
+```
+
+Do some setup for capybara:
+```
+sudo yum install epel-release
+sudo yum install qtwebkit-devel
 ```
 
 ### Clone the project
