@@ -102,7 +102,7 @@ sudo yum install java-1.7.0-openjdk-headless.x86_64
 
 The search engine should be setup in a separated server. Change XX and Y with its version.
 ```
-sudo rpm -Uvh https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-1.3.2.noarch.rpm
+sudo rpm -Uvh https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-1.2.1.noarch.rpm
 sudo /bin/systemctl daemon-reload
 sudo /bin/systemctl enable elasticsearch.service
 ```
@@ -121,7 +121,7 @@ http.max_content_length: 100
 Setup plugins:
 ```
 cd /usr/share/elasticsearch
-./bin/plugin -install elasticsearch/elasticsearch-mapper-attachments/1.7.0
+./bin/plugin -install elasticsearch/elasticsearch-mapper-attachments/2.2.0
 ```
 
 Start the server:
