@@ -117,6 +117,13 @@ path.conf: /etc/elasticsearch
 transport.tcp.compress: true
 http.max_content_length: 100
 ```
+
+Setup plugins:
+```
+cd /usr/share/elasticsearch
+./bin/plugin -install elasticsearch/elasticsearch-mapper-attachments/1.7.0
+```
+
 Start the server:
 ```
 sudo service elasticsearch start
