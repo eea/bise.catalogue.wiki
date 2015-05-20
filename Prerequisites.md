@@ -4,7 +4,7 @@ Be sure that you have this software and libraries installed on the server before
 
 # Initial steps
 ```
-# yum install curl git-core python-software-properties libsqlite3-dev
+# yum install curl git-core python-software-properties libsqlite3-dev redis
 ```
 
 # Nginx
