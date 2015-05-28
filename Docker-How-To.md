@@ -11,12 +11,3 @@ An workaround would be to:
     docker run eeacms/bise.catalogue cat Gemfile.lock > Gemfile.lock
     git commit ... # updated Gemfile.lock
 
-## Setup
-
-    docker-compose build
-    docker-compose run web rake db:create
-    docker-compose run web rake db:migrate
-
-## Running
-
-    docker-compose up
