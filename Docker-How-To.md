@@ -1,5 +1,3 @@
-This page describes how to set up a docker instance and starts from the premise that you already have `docker-composer` installed.
-
 ## Building a new image
 
 Since there are a lot of gem dependencies that point to GitHub repositories master branches, the Gemfile.lock will modify almost all the time a new build is built.
