@@ -10,15 +10,17 @@ As of 01/07/2015 we are using Docker for deployment of the BISE Catalogue servic
     # edit .secret, add authentication to the email server, see https://github.com/eea/eea.docker.postfix/blob/master/.secret.example for more details
 
 **Step 2**: Start the containers
+
 (we need to start them once so the data volumes are created)
 
      docker-compose up -d
 
-**Step 3a**: Initialise database (for new setup)
+**Step 3a**: Initialise database (for new setup only)
 
      docker exec -it eeadockerbisecatalogue_web_1 bundle exec rake db:create db:migrate
 
 **Step 3b**: Migrate existing database (for migrating data from an existing installation)
+
 (we are using two scripts to fetch data from an existing instance and another one to push it into the data containers)
 
      docker-compose stop
