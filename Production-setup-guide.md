@@ -1,5 +1,6 @@
-As of 01/07/2015 we are using Docker for deployment of the BISE Catalogue service. To setup a production instance, one must use the orchestration from: https://github.com/eea/eea.docker.bise.catalogue .
+s of 01/07/2015 we are using Docker for deployment of the BISE Catalogue service. To setup a production instance, one must use the orchestration from: https://github.com/eea/eea.docker.bise.catalogue .
 
+## Initial setup
 **Step 1**: Clone the repo. Setup secrets
 
     git clone https://github.com/eea/eea.docker.bise.catalogue.git
@@ -38,4 +39,14 @@ As of 01/07/2015 we are using Docker for deployment of the BISE Catalogue servic
 
 The Docker service should expose a frontend nginx container on the port 80.
 
+## Code changes / re-deployment
 
+Any changes to the eea/bise.catalogue repository will trigger a new build in Docker Hub: https://registry.hub.docker.com/u/eeacms/bise.catalogue/
+
+To apply them on production, run:
+
+    cd eea.docker.bise.catalogue
+    docker pull eeacms/bise.catalogue:latest
+    docker-compose stop
+    docker-compose up -d
+    docker exec -it eeadockerbisecatalogue_web_1 rake db:migrate
